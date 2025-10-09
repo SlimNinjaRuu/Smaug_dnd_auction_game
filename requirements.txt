@@ -1,0 +1,3 @@
+dnd-auction-game
+numpy
+matplotlib

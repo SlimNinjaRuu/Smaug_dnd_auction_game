@@ -1,6 +1,6 @@
 # Local runner / quick tests
 
-from agents.my_agent import MikeAgent
+from agents.my_agent import MikeAgent_v2
 
 def fake_round(agent):
     # very light local smoke test
@@ -13,5 +13,5 @@ def fake_round(agent):
     print(f"{agent.name} bids {b} for {item['name']} with value {item['value']} and gold {gold}")
 
 if __name__ == "__main__":
-    a = MikeAgent()
+    a = MikeAgent_v2()
     fake_round(a)
